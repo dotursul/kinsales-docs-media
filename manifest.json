@@ -1,0 +1,440 @@
+{
+  "product": "BALKOM-1A",
+  "rights_holder": "Kinematika",
+  "rights_statement": "On 2026-12-06 the operator confirmed these figures belong to Kinematika and authorized publication of the optimized derivatives.",
+  "source_pdf_included": false,
+  "assets": [
+    {
+      "id": "b1a-2025-fig-p1-1",
+      "path": "balkom-1a/b1a-2025-fig-p1-1.webp",
+      "sha256": "c460431dff4a8d9bfbd827fb23d67bfbbfe280527fa2e33ccb3eae566cda1a9d",
+      "bytes": 22352,
+      "mime": "image/webp",
+      "rights": "operator_confirmed_kinematika_2026-12-06",
+      "review_status": "owner_set_approval"
+    },
+    {
+      "id": "b1a-2025-fig-p1-2",
+      "path": "balkom-1a/b1a-2025-fig-p1-2.webp",
+      "sha256": "8cdd74011833b0249aad8b981a49bc2bd75c53bf6d477ff316f1924969c482d9",
+      "bytes": 23804,
+      "mime": "image/webp",
+      "rights": "operator_confirmed_kinematika_2026-12-06",
+      "review_status": "owner_set_approval"
+    },
+    {
+      "id": "b1a-2025-fig-p1-3",
+      "path": "balkom-1a/b1a-2025-fig-p1-3.webp",
+      "sha256": "254f71735c11e1717892619b536b7291500a3fc2ed90b86426382ad0b07c3700",
+      "bytes": 24838,
+      "mime": "image/webp",
+      "rights": "operator_confirmed_kinematika_2026-12-06",
+      "review_status": "owner_set_approval"
+    },
+    {
+      "id": "b1a-2025-p001-x0016",
+      "path": "balkom-1a/b1a-2025-p001-x0016.webp",
+      "sha256": "6b431d240366e269c0ca0ca657559e3f03f6a882c57aa2d5f60b5ac9299469ff",
+      "bytes": 3178,
+      "mime": "image/webp",
+      "rights": "operator_confirmed_kinematika_2026-12-06",
+      "review_status": "owner_set_approval"
+    },
+    {
+      "id": "b1a-2025-p006-x0075",
+      "path": "balkom-1a/b1a-2025-p006-x0075.webp",
+      "sha256": "d57f419253361b75d58874d8f6f642db5d8f27e7aa1d4466edc1bd6627465872",
+      "bytes": 102198,
+      "mime": "image/webp",
+      "rights": "operator_confirmed_kinematika_2026-12-06",
+      "review_status": "owner_set_approval"
+    },
+    {
+      "id": "b1a-2025-p007-x0078",
+      "path": "balkom-1a/b1a-2025-p007-x0078.webp",
+      "sha256": "6e9c17ab681557620b99c684068574df0ef3c8646b236f8ea021b6ae77904a7f",
+      "bytes": 17942,
+      "mime": "image/webp",
+      "rights": "operator_confirmed_kinematika_2026-12-06",
+      "review_status": "owner_set_approval"
+    },
+    {
+      "id": "b1a-2025-p008-x0081",
+      "path": "balkom-1a/b1a-2025-p008-x0081.webp",
+      "sha256": "28a086a75e28bbdef4a96816d7b02153d0761a5f30f14d6f3eee442fc0ee7e6d",
+      "bytes": 8702,
+      "mime": "image/webp",
+      "rights": "operator_confirmed_kinematika_2026-12-06",
+      "review_status": "owner_set_approval"
+    },
+    {
+      "id": "b1a-2025-p009-x0084",
+      "path": "balkom-1a/b1a-2025-p009-x0084.webp",
+      "sha256": "8246cc855bcfb4850be4c755c41944228a4c331ce6dc26efc916d87791bcf4b9",
+      "bytes": 8036,
+      "mime": "image/webp",
+      "rights": "operator_confirmed_kinematika_2026-12-06",
+      "review_status": "owner_set_approval"
+    },
+    {
+      "id": "b1a-2025-p009-x0085",
+      "path": "balkom-1a/b1a-2025-p009-x0085.webp",
+      "sha256": "25dcd6c14f88655bb40ac7908d2da768e2564bf5e6a38e63adbc8b1cbebcaf25",
+      "bytes": 10608,
+      "mime": "image/webp",
+      "rights": "operator_confirmed_kinematika_2026-12-06",
+      "review_status": "owner_set_approval"
+    },
+    {
+      "id": "b1a-2025-p010-x0088",
+      "path": "balkom-1a/b1a-2025-p010-x0088.webp",
+      "sha256": "17970c32f0ac5992b2bdde58dc64bf77ad1d3056fd9cc9ab183ac739724d48d0",
+      "bytes": 9076,
+      "mime": "image/webp",
+      "rights": "operator_confirmed_kinematika_2026-12-06",
+      "review_status": "owner_set_approval"
+    },
+    {
+      "id": "b1a-2025-p010-x0089",
+      "path": "balkom-1a/b1a-2025-p010-x0089.webp",
+      "sha256": "691a747228772f80125a8db4d4f7f325edee0c4fae8630abf4a5b3bcfdaf8058",
+      "bytes": 7202,
+      "mime": "image/webp",
+      "rights": "operator_confirmed_kinematika_2026-12-06",
+      "review_status": "owner_set_approval"
+    },
+    {
+      "id": "b1a-2025-p011-x0092",
+      "path": "balkom-1a/b1a-2025-p011-x0092.webp",
+      "sha256": "b0843c42a3e84aa571c751efb9888fff3dd7fe08d53f184b50242e63ba306dc5",
+      "bytes": 7998,
+      "mime": "image/webp",
+      "rights": "operator_confirmed_kinematika_2026-12-06",
+      "review_status": "owner_set_approval"
+    },
+    {
+      "id": "b1a-2025-p011-x0093",
+      "path": "balkom-1a/b1a-2025-p011-x0093.webp",
+      "sha256": "45bb59949a06cde2350449f11e91f6669d12a1fbc77ff1522d64da0e61c603a9",
+      "bytes": 6764,
+      "mime": "image/webp",
+      "rights": "operator_confirmed_kinematika_2026-12-06",
+      "review_status": "owner_set_approval"
+    },
+    {
+      "id": "b1a-2025-p012-x0096",
+      "path": "balkom-1a/b1a-2025-p012-x0096.webp",
+      "sha256": "fef1557235be0847a2e53f9a5bc1aa034e310be766b81d6d545398174af96e34",
+      "bytes": 7426,
+      "mime": "image/webp",
+      "rights": "operator_confirmed_kinematika_2026-12-06",
+      "review_status": "owner_set_approval"
+    },
+    {
+      "id": "b1a-2025-p012-x0097",
+      "path": "balkom-1a/b1a-2025-p012-x0097.webp",
+      "sha256": "38f4a2e12c335d60a51a0d01588e65b56f9397a71bd2257993a4398e6f048944",
+      "bytes": 9184,
+      "mime": "image/webp",
+      "rights": "operator_confirmed_kinematika_2026-12-06",
+      "review_status": "owner_set_approval"
+    },
+    {
+      "id": "b1a-2025-p013-x0100",
+      "path": "balkom-1a/b1a-2025-p013-x0100.webp",
+      "sha256": "4331c6d6390e4b2b8353e6ee51ff279bc6d13b06dd7a0f929606b498706657db",
+      "bytes": 7604,
+      "mime": "image/webp",
+      "rights": "operator_confirmed_kinematika_2026-12-06",
+      "review_status": "owner_set_approval"
+    },
+    {
+      "id": "b1a-2025-p014-x0103",
+      "path": "balkom-1a/b1a-2025-p014-x0103.webp",
+      "sha256": "2c53f01286fbf894b0bcce74bbe16c6948fa18aceb8159f0034b23dca59bb15e",
+      "bytes": 9982,
+      "mime": "image/webp",
+      "rights": "operator_confirmed_kinematika_2026-12-06",
+      "review_status": "owner_set_approval"
+    },
+    {
+      "id": "b1a-2025-p015-x0108",
+      "path": "balkom-1a/b1a-2025-p015-x0108.webp",
+      "sha256": "fbe20411893d2036ed5d0276123fb62575649c53533e1aa19b761144c82efcf7",
+      "bytes": 41918,
+      "mime": "image/webp",
+      "rights": "operator_confirmed_kinematika_2026-12-06",
+      "review_status": "owner_set_approval"
+    },
+    {
+      "id": "b1a-2025-p016-x0111",
+      "path": "balkom-1a/b1a-2025-p016-x0111.webp",
+      "sha256": "04638c9f32b54a0426d14d689c7c6484ed266fd32aae8d5c0dd121dd3c5f0254",
+      "bytes": 40352,
+      "mime": "image/webp",
+      "rights": "operator_confirmed_kinematika_2026-12-06",
+      "review_status": "owner_set_approval"
+    },
+    {
+      "id": "b1a-2025-p017-x0114",
+      "path": "balkom-1a/b1a-2025-p017-x0114.webp",
+      "sha256": "2f36479a4c2a2ec92ccbbd05f2bf34273b8dba0497f7af24abbde445575c121a",
+      "bytes": 42346,
+      "mime": "image/webp",
+      "rights": "operator_confirmed_kinematika_2026-12-06",
+      "review_status": "owner_set_approval"
+    },
+    {
+      "id": "b1a-2025-p018-x0117",
+      "path": "balkom-1a/b1a-2025-p018-x0117.webp",
+      "sha256": "9433915588534e0b513208d5ce8886a0b0e45ac395cf453c20cc3f7275d68f4a",
+      "bytes": 10002,
+      "mime": "image/webp",
+      "rights": "operator_confirmed_kinematika_2026-12-06",
+      "review_status": "owner_set_approval"
+    },
+    {
+      "id": "b1a-2025-p020-x0122",
+      "path": "balkom-1a/b1a-2025-p020-x0122.webp",
+      "sha256": "f2693c1831c57f0fc379d4cd52350abde9d9c500b928b1a8311849c267336527",
+      "bytes": 179074,
+      "mime": "image/webp",
+      "rights": "operator_confirmed_kinematika_2026-12-06",
+      "review_status": "owner_set_approval"
+    },
+    {
+      "id": "b1a-2025-p021-x0125",
+      "path": "balkom-1a/b1a-2025-p021-x0125.webp",
+      "sha256": "50bea95e421d576328b68742bbc74007b375e3c109a742b4bd08c9d83731743b",
+      "bytes": 76576,
+      "mime": "image/webp",
+      "rights": "operator_confirmed_kinematika_2026-12-06",
+      "review_status": "owner_set_approval"
+    },
+    {
+      "id": "b1a-2025-p022-x0128",
+      "path": "balkom-1a/b1a-2025-p022-x0128.webp",
+      "sha256": "81e47656f065f89edb7d9a3506861ea5c388cf4598a5f9c41d5403b0d16b10f3",
+      "bytes": 85138,
+      "mime": "image/webp",
+      "rights": "operator_confirmed_kinematika_2026-12-06",
+      "review_status": "owner_set_approval"
+    },
+    {
+      "id": "b1a-2025-p025-x0135",
+      "path": "balkom-1a/b1a-2025-p025-x0135.webp",
+      "sha256": "20e1ae51a9bf40b4db5023e6bd014cc8fabc26a79a4c46b118198f3ef4b0c3ba",
+      "bytes": 150290,
+      "mime": "image/webp",
+      "rights": "operator_confirmed_kinematika_2026-12-06",
+      "review_status": "owner_set_approval"
+    },
+    {
+      "id": "b1a-2025-p026-x0138",
+      "path": "balkom-1a/b1a-2025-p026-x0138.webp",
+      "sha256": "599d92897efb0b7ac9c5ea858fdd3ee5028deb798b58457a574581ddb5297b8d",
+      "bytes": 143746,
+      "mime": "image/webp",
+      "rights": "operator_confirmed_kinematika_2026-12-06",
+      "review_status": "owner_set_approval"
+    },
+    {
+      "id": "b1a-2025-p028-x0143",
+      "path": "balkom-1a/b1a-2025-p028-x0143.webp",
+      "sha256": "3fb274d73cc983685f0a8f3c7dcfcd3f3668b3b4fed904b471ab502eac98c1a2",
+      "bytes": 97864,
+      "mime": "image/webp",
+      "rights": "operator_confirmed_kinematika_2026-12-06",
+      "review_status": "owner_set_approval"
+    },
+    {
+      "id": "b1a-2025-p028-x0144",
+      "path": "balkom-1a/b1a-2025-p028-x0144.webp",
+      "sha256": "7880cb335934c8c96e9789082c33ad64a63fa1a556f86e4fb50079a007681337",
+      "bytes": 3412,
+      "mime": "image/webp",
+      "rights": "operator_confirmed_kinematika_2026-12-06",
+      "review_status": "owner_set_approval"
+    },
+    {
+      "id": "b1a-2025-p029-x0147",
+      "path": "balkom-1a/b1a-2025-p029-x0147.webp",
+      "sha256": "92c552d3822bd44e25efca6e2e6e767c163c1f0fff8139acb5df468a30271ab1",
+      "bytes": 63696,
+      "mime": "image/webp",
+      "rights": "operator_confirmed_kinematika_2026-12-06",
+      "review_status": "owner_set_approval"
+    },
+    {
+      "id": "b1a-2025-p030-x0150",
+      "path": "balkom-1a/b1a-2025-p030-x0150.webp",
+      "sha256": "9805cb194b368303c1b084dcf945d6f2bbde6b2bbdd447c8a27c45a4c1357f04",
+      "bytes": 9796,
+      "mime": "image/webp",
+      "rights": "operator_confirmed_kinematika_2026-12-06",
+      "review_status": "owner_set_approval"
+    },
+    {
+      "id": "b1a-2025-p031-x0153",
+      "path": "balkom-1a/b1a-2025-p031-x0153.webp",
+      "sha256": "a6f47ce7e418913b9d37b07fcd0d3ec715bd3facf0de1e82796ebf42ae0bc14b",
+      "bytes": 229936,
+      "mime": "image/webp",
+      "rights": "operator_confirmed_kinematika_2026-12-06",
+      "review_status": "owner_set_approval"
+    },
+    {
+      "id": "b1a-2025-p032-x0156",
+      "path": "balkom-1a/b1a-2025-p032-x0156.webp",
+      "sha256": "12c89a21dfeba8038b8b028b01e4cfd1b24656d85fb442963c3b759452458237",
+      "bytes": 17764,
+      "mime": "image/webp",
+      "rights": "operator_confirmed_kinematika_2026-12-06",
+      "review_status": "owner_set_approval"
+    },
+    {
+      "id": "b1a-2025-p033-x0159",
+      "path": "balkom-1a/b1a-2025-p033-x0159.webp",
+      "sha256": "71cd8917821b4646009daefe9816ee2bd8f08854b2534c3ebdd911d5c0eb5d5a",
+      "bytes": 66408,
+      "mime": "image/webp",
+      "rights": "operator_confirmed_kinematika_2026-12-06",
+      "review_status": "owner_set_approval"
+    },
+    {
+      "id": "b1a-2025-p034-x0162",
+      "path": "balkom-1a/b1a-2025-p034-x0162.webp",
+      "sha256": "06b747cbe3922cb9d99ca6c60901abcd1fe61a31f6efc8f6ed2959a0e0576995",
+      "bytes": 70022,
+      "mime": "image/webp",
+      "rights": "operator_confirmed_kinematika_2026-12-06",
+      "review_status": "owner_set_approval"
+    },
+    {
+      "id": "b1a-2025-p036-x0167",
+      "path": "balkom-1a/b1a-2025-p036-x0167.webp",
+      "sha256": "4fd3f14c2623a7442a61dd7764498e6a02c0b83f9eced31910fb630c0cfc5cfc",
+      "bytes": 61908,
+      "mime": "image/webp",
+      "rights": "operator_confirmed_kinematika_2026-12-06",
+      "review_status": "owner_set_approval"
+    },
+    {
+      "id": "b1a-2025-p037-x0170",
+      "path": "balkom-1a/b1a-2025-p037-x0170.webp",
+      "sha256": "0e8116187ec012c98a3d3eb6f511b00e1800dcc23759edcf35e20d4bb8d52b87",
+      "bytes": 156176,
+      "mime": "image/webp",
+      "rights": "operator_confirmed_kinematika_2026-12-06",
+      "review_status": "owner_set_approval"
+    },
+    {
+      "id": "b1a-2025-p039-x0175",
+      "path": "balkom-1a/b1a-2025-p039-x0175.webp",
+      "sha256": "4ed6db0a46ef71ed61961d34d5b097fcbaadb1d681ad07957a2b15f6839f75b0",
+      "bytes": 170124,
+      "mime": "image/webp",
+      "rights": "operator_confirmed_kinematika_2026-12-06",
+      "review_status": "owner_set_approval"
+    },
+    {
+      "id": "b1a-2025-p040-x0178",
+      "path": "balkom-1a/b1a-2025-p040-x0178.webp",
+      "sha256": "ffab21b1127cabac674c24f639cdffcec04b7736e7f23ba08b6c6f224ed9cb2b",
+      "bytes": 202160,
+      "mime": "image/webp",
+      "rights": "operator_confirmed_kinematika_2026-12-06",
+      "review_status": "owner_set_approval"
+    },
+    {
+      "id": "b1a-2025-p041-x0181",
+      "path": "balkom-1a/b1a-2025-p041-x0181.webp",
+      "sha256": "e24ed7695839d4458d04f041e216f32c7479aedc3d80a64461f371a85b281dfa",
+      "bytes": 189996,
+      "mime": "image/webp",
+      "rights": "operator_confirmed_kinematika_2026-12-06",
+      "review_status": "owner_set_approval"
+    },
+    {
+      "id": "b1a-2025-p043-x0186",
+      "path": "balkom-1a/b1a-2025-p043-x0186.webp",
+      "sha256": "1b7edb46726019ec627e621f9d8eae4999a65097054161a5e9a997d3531dd5fc",
+      "bytes": 198394,
+      "mime": "image/webp",
+      "rights": "operator_confirmed_kinematika_2026-12-06",
+      "review_status": "owner_set_approval"
+    },
+    {
+      "id": "b1a-2025-p043-x0187",
+      "path": "balkom-1a/b1a-2025-p043-x0187.webp",
+      "sha256": "94dc9ebe60138d4be22961f8b009c41f78c4240ad7c2ca07c3804cbe5eb036b3",
+      "bytes": 30798,
+      "mime": "image/webp",
+      "rights": "operator_confirmed_kinematika_2026-12-06",
+      "review_status": "owner_set_approval"
+    },
+    {
+      "id": "b1a-2025-p044-x0190",
+      "path": "balkom-1a/b1a-2025-p044-x0190.webp",
+      "sha256": "3a3b7e0809732dc38266b3f6cbe54f0d285f0c49c76cb60d0c5173763936b42e",
+      "bytes": 11310,
+      "mime": "image/webp",
+      "rights": "operator_confirmed_kinematika_2026-12-06",
+      "review_status": "owner_set_approval"
+    },
+    {
+      "id": "b1a-2025-p045-x0193",
+      "path": "balkom-1a/b1a-2025-p045-x0193.webp",
+      "sha256": "7ffa93b227a4af386c146cff375c372a17613660f172390b495c46aca557607e",
+      "bytes": 72072,
+      "mime": "image/webp",
+      "rights": "operator_confirmed_kinematika_2026-12-06",
+      "review_status": "owner_set_approval"
+    },
+    {
+      "id": "b1a-2025-p046-x0196",
+      "path": "balkom-1a/b1a-2025-p046-x0196.webp",
+      "sha256": "bb56d63dbbce6c38e6aa78c15771ed4b89e678e841a69a6cbfe8c08c503d5b62",
+      "bytes": 7628,
+      "mime": "image/webp",
+      "rights": "operator_confirmed_kinematika_2026-12-06",
+      "review_status": "owner_set_approval"
+    },
+    {
+      "id": "b1a-2025-p048-x0201",
+      "path": "balkom-1a/b1a-2025-p048-x0201.webp",
+      "sha256": "8dfb8305dae29b5eab78f3902ecd8c35cbd856939c917f6a9089dd0d9565b903",
+      "bytes": 34800,
+      "mime": "image/webp",
+      "rights": "operator_confirmed_kinematika_2026-12-06",
+      "review_status": "owner_set_approval"
+    },
+    {
+      "id": "b1a-2025-p049-x0204",
+      "path": "balkom-1a/b1a-2025-p049-x0204.webp",
+      "sha256": "3235777d7334845bc5eca93b68767b63dedceb5f313205834ebdb43a4a881261",
+      "bytes": 119036,
+      "mime": "image/webp",
+      "rights": "operator_confirmed_kinematika_2026-12-06",
+      "review_status": "owner_set_approval"
+    },
+    {
+      "id": "b1a-2025-p050-x0207",
+      "path": "balkom-1a/b1a-2025-p050-x0207.webp",
+      "sha256": "fec719644a7eb43653ead249e3448222b76b2369042f54bf2f79bf197b290b2c",
+      "bytes": 144922,
+      "mime": "image/webp",
+      "rights": "operator_confirmed_kinematika_2026-12-06",
+      "review_status": "owner_set_approval"
+    },
+    {
+      "id": "b1a-2025-p050-x0208",
+      "path": "balkom-1a/b1a-2025-p050-x0208.webp",
+      "sha256": "b3c352dce044862bb60f8f0a01323803d68f6c101d8bc4babce8a8ec66fc19e1",
+      "bytes": 216130,
+      "mime": "image/webp",
+      "rights": "operator_confirmed_kinematika_2026-12-06",
+      "review_status": "owner_set_approval"
+    }
+  ]
+}
