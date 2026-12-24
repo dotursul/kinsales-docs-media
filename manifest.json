@@ -435,6 +435,15 @@
       "mime": "image/webp",
       "rights": "operator_confirmed_kinematika_2026-12-06",
       "review_status": "owner_set_approval"
+    },
+    {
+      "id": "hall-effect-tachometer",
+      "path": "tachometers/hall-effect-tachometer.webp",
+      "sha256": "d9fcb3d59fbdf80984ab9c2d9458dcd8673632bb5e3dfd9c32de7f48778602b5",
+      "bytes": 42382,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized"
     }
   ]
 }
