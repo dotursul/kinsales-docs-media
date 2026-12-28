@@ -1349,6 +1349,602 @@
         "applicability": "manual_example_current_build_not_verified",
         "masked_fields": false
       }
+    },
+    {
+      "id": "b2c-ks-kit",
+      "path": "balkom-2c/ks-2016/b2c-ks-kit.webp",
+      "sha256": "8f7d7ea2456302b1ab11f7fa3aa394aa862f5378734524eb79dc014316eabe7e",
+      "bytes": 377096,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "КИН 028.00.00.000 ПиРЭ (2016)",
+        "pdf_page": "6",
+        "figure": "4.1",
+        "masked_fields": false
+      }
+    },
+    {
+      "id": "b2c-ks-connectors",
+      "path": "balkom-2c/ks-2016/b2c-ks-connectors.webp",
+      "sha256": "84cce0084e4fb478e6cbb2f34e02bfb0fbccc5d6521c478ffd33b1e2f4976f72",
+      "bytes": 433448,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "КИН 028.00.00.000 ПиРЭ (2016)",
+        "pdf_page": "7",
+        "figure": "4.2",
+        "masked_fields": false
+      }
+    },
+    {
+      "id": "b2c-ks-functional-diagram",
+      "path": "balkom-2c/ks-2016/b2c-ks-functional-diagram.webp",
+      "sha256": "0b182e2e5352f16d7cd639dd21ac344a166f284fe88d9233cf3273196ca5cc31",
+      "bytes": 15544,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "КИН 028.00.00.000 ПиРЭ (2016)",
+        "pdf_page": "8",
+        "figure": "4.3",
+        "masked_fields": false
+      }
+    },
+    {
+      "id": "b2c-ks-electrical-diagram",
+      "path": "balkom-2c/ks-2016/b2c-ks-electrical-diagram.webp",
+      "sha256": "f6af5ffafca9fe4f20b1ef217f9fa34056e55d0c0573c9cc87da2da0480eb37e",
+      "bytes": 174066,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "КИН 028.00.00.000 ПиРЭ (2016)",
+        "pdf_page": "54",
+        "figure": "Приложение 3",
+        "masked_fields": false
+      }
+    },
+    {
+      "id": "b2c-ks-start-version",
+      "path": "balkom-2c/ks-2016/b2c-ks-start-version.webp",
+      "sha256": "851b22526e868aed082eb15d64a713aa903b7105801a94faaef7e16b1c3c0d8f",
+      "bytes": 116698,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "КИН 028.00.00.000 ПиРЭ (2016)",
+        "pdf_page": "11",
+        "figure": "7.0",
+        "masked_fields": false
+      }
+    },
+    {
+      "id": "b2c-ks-home",
+      "path": "balkom-2c/ks-2016/b2c-ks-home.webp",
+      "sha256": "a576df77dc1853ad5f0f1132e9260f8d613494294880c268777df7f6885d41ca",
+      "bytes": 125154,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "КИН 028.00.00.000 ПиРЭ (2016)",
+        "pdf_page": "11",
+        "figure": "7.1",
+        "masked_fields": true
+      }
+    },
+    {
+      "id": "b2c-supplied-one-plane",
+      "path": "balkom-2c/supplied-ui/b2c-supplied-one-plane.webp",
+      "sha256": "0047a9aab3ab1ddc8f1f88e276d1102e1ac0efba2ebd447528bc79685cb2c5fd",
+      "bytes": 16482,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "type": "operator_desktop_capture",
+        "build_verified": false
+      }
+    },
+    {
+      "id": "b2c-supplied-two-planes",
+      "path": "balkom-2c/supplied-ui/b2c-supplied-two-planes.webp",
+      "sha256": "e0836c057e8ed7378d26a79b9ec8e004991ab8805a0c72de6bd449b5dc3dacdd",
+      "bytes": 14936,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "type": "operator_desktop_capture",
+        "build_verified": false
+      }
+    },
+    {
+      "id": "b2c-ks-sensor-settings",
+      "path": "balkom-2c/ks-2016/b2c-ks-sensor-settings.webp",
+      "sha256": "e3235b66a66c79f0caeec6538225f31436e378a36f72185dd84d3cb32f13b011",
+      "bytes": 74604,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "КИН 028.00.00.000 ПиРЭ (2016)",
+        "pdf_page": "14",
+        "figure": "7.2",
+        "masked_fields": true
+      }
+    },
+    {
+      "id": "b2c-ks-touch-numeric",
+      "path": "balkom-2c/ks-2016/b2c-ks-touch-numeric.webp",
+      "sha256": "77878ea46174a9eebfbe4d58a51fc9311bafefcd6e22a6c19ea7c56890ecf5a6",
+      "bytes": 323450,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "КИН 028.00.00.000 ПиРЭ (2016)",
+        "pdf_page": "52",
+        "figure": "П.2.1",
+        "masked_fields": true
+      }
+    },
+    {
+      "id": "b2c-ks-touch-text",
+      "path": "balkom-2c/ks-2016/b2c-ks-touch-text.webp",
+      "sha256": "1b4b15a48f051f4d4cca9c71cbd48dc9d8eb4bfec63ad79f50f7c927fb65cb4d",
+      "bytes": 83212,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "КИН 028.00.00.000 ПиРЭ (2016)",
+        "pdf_page": "53",
+        "figure": "П.2.2",
+        "masked_fields": false
+      }
+    },
+    {
+      "id": "b2c-ks-primary-inputs",
+      "path": "balkom-2c/ks-2016/b2c-ks-primary-inputs.webp",
+      "sha256": "f3194eefea909db85436c69dd84c9c475ccebda98cb6a9b2e34d9a0f80e2e2e6",
+      "bytes": 93906,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "КИН 028.00.00.000 ПиРЭ (2016)",
+        "pdf_page": "16",
+        "figure": "7.3",
+        "masked_fields": false
+      }
+    },
+    {
+      "id": "b2c-ks-drilling-inputs",
+      "path": "balkom-2c/ks-2016/b2c-ks-drilling-inputs.webp",
+      "sha256": "6c0c3f8cff9a8320695a85f1a6468762550c75a639e79fca05b6492877b5eda7",
+      "bytes": 116054,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "КИН 028.00.00.000 ПиРЭ (2016)",
+        "pdf_page": "17",
+        "figure": "7.4",
+        "masked_fields": false
+      }
+    },
+    {
+      "id": "b2c-ks-tolerance-grade",
+      "path": "balkom-2c/ks-2016/b2c-ks-tolerance-grade.webp",
+      "sha256": "a4c9ae11a2b752a604bc16a487de38e98cc25aa514efe546ab7009e57ca6e06d",
+      "bytes": 102658,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "КИН 028.00.00.000 ПиРЭ (2016)",
+        "pdf_page": "18",
+        "figure": "7.5.а",
+        "masked_fields": false
+      }
+    },
+    {
+      "id": "b2c-ks-four-stages",
+      "path": "balkom-2c/ks-2016/b2c-ks-four-stages.webp",
+      "sha256": "b101bcd418c980f3753c8241159ebf01c2a48392824eb26c181cf956b9feb92f",
+      "bytes": 138684,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "КИН 028.00.00.000 ПиРЭ (2016)",
+        "pdf_page": "20",
+        "figure": "7.6",
+        "masked_fields": false
+      }
+    },
+    {
+      "id": "b2c-ks-monitoring",
+      "path": "balkom-2c/ks-2016/b2c-ks-monitoring.webp",
+      "sha256": "7e17d1b56fa739b4a5b392333c29c6fadcb2ae8562c0e655e7dd1fb8a56c56b3",
+      "bytes": 100600,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "КИН 028.00.00.000 ПиРЭ (2016)",
+        "pdf_page": "20",
+        "figure": "7.7",
+        "masked_fields": false
+      }
+    },
+    {
+      "id": "b2c-ks-plane1-enabled",
+      "path": "balkom-2c/ks-2016/b2c-ks-plane1-enabled.webp",
+      "sha256": "70cd137b0006a7742187758a51a02cf445ecad475c22d73984face429206c26b",
+      "bytes": 141252,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "КИН 028.00.00.000 ПиРЭ (2016)",
+        "pdf_page": "21",
+        "figure": "7.8",
+        "masked_fields": false
+      }
+    },
+    {
+      "id": "b2c-ks-correction-polar",
+      "path": "balkom-2c/ks-2016/b2c-ks-correction-polar.webp",
+      "sha256": "8ab0687c7964caa1edb32cd502a74a475a919afad29ecda208afab135f5007dd",
+      "bytes": 107560,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "КИН 028.00.00.000 ПиРЭ (2016)",
+        "pdf_page": "23",
+        "figure": "7.9.а / 7.20",
+        "masked_fields": false
+      }
+    },
+    {
+      "id": "b2c-ks-correction-blades",
+      "path": "balkom-2c/ks-2016/b2c-ks-correction-blades.webp",
+      "sha256": "c66193c877a58d44824e15b2b55abcb4f7ae300a2cc2b9dae003f8694b4f7854",
+      "bytes": 118292,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "КИН 028.00.00.000 ПиРЭ (2016)",
+        "pdf_page": "23 / 34",
+        "figure": "7.9.б / 7.18",
+        "masked_fields": false
+      }
+    },
+    {
+      "id": "b2c-ks-correction-drilling",
+      "path": "balkom-2c/ks-2016/b2c-ks-correction-drilling.webp",
+      "sha256": "bb3b8ddd2e3c96373beaa660151a7ff97cb571eade6b5f15b5d03a3f20926e33",
+      "bytes": 97102,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "КИН 028.00.00.000 ПиРЭ (2016)",
+        "pdf_page": "24 / 35",
+        "figure": "7.9.в / 7.19",
+        "masked_fields": false
+      }
+    },
+    {
+      "id": "b2c-ks-run-history",
+      "path": "balkom-2c/ks-2016/b2c-ks-run-history.webp",
+      "sha256": "da5a171d87782f159ee798cc71da496a651fd951d8edeec492dde8dcd4954c68",
+      "bytes": 1452,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "КИН 028.00.00.000 ПиРЭ (2016)",
+        "pdf_page": "26",
+        "figure": "7.10.а",
+        "masked_fields": true
+      }
+    },
+    {
+      "id": "b2c-ks-angle-dialog",
+      "path": "balkom-2c/ks-2016/b2c-ks-angle-dialog.webp",
+      "sha256": "75ec5357aa3920e902fcbd472dfbb06ce3716ca0700c78a84c85f980273e4a43",
+      "bytes": 113706,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "КИН 028.00.00.000 ПиРЭ (2016)",
+        "pdf_page": "27",
+        "figure": "7.10.б",
+        "masked_fields": false
+      }
+    },
+    {
+      "id": "b2c-ks-plane-shift",
+      "path": "balkom-2c/ks-2016/b2c-ks-plane-shift.webp",
+      "sha256": "9aef2c6fbefecc808597cdab8a39966090ce0798c76afa5a58cd88077294735e",
+      "bytes": 131946,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "КИН 028.00.00.000 ПиРЭ (2016)",
+        "pdf_page": "28",
+        "figure": "7.11",
+        "masked_fields": false
+      }
+    },
+    {
+      "id": "b2c-ks-vector-calculator",
+      "path": "balkom-2c/ks-2016/b2c-ks-vector-calculator.webp",
+      "sha256": "3d8592ba73f6293b7594372db44f241770d50cefdd0c21fc60101151f79e8b90",
+      "bytes": 5880,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "КИН 028.00.00.000 ПиРЭ (2016)",
+        "pdf_page": "29",
+        "figure": "7.12",
+        "masked_fields": false
+      }
+    },
+    {
+      "id": "b2c-ks-influence-values",
+      "path": "balkom-2c/ks-2016/b2c-ks-influence-values.webp",
+      "sha256": "67dfe4e77e66053bafbc5219a90c7142158a2e0bb74126c09f7b3c9e6e4ccf04",
+      "bytes": 47506,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "КИН 028.00.00.000 ПиРЭ (2016)",
+        "pdf_page": "30",
+        "figure": "7.13",
+        "masked_fields": false
+      }
+    },
+    {
+      "id": "b2c-ks-rotor-records",
+      "path": "balkom-2c/ks-2016/b2c-ks-rotor-records.webp",
+      "sha256": "e8e32c4fb64023a7e620affdf347697ba0ca7b8e0e4c649fc1f1208ba1075bee",
+      "bytes": 25286,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "КИН 028.00.00.000 ПиРЭ (2016)",
+        "pdf_page": "30",
+        "figure": "7.14",
+        "masked_fields": true
+      }
+    },
+    {
+      "id": "b2c-ks-report-archive",
+      "path": "balkom-2c/ks-2016/b2c-ks-report-archive.webp",
+      "sha256": "0a49569e1435c0712586f1f1dffdb3da988d3393be289dd946f40357b415d954",
+      "bytes": 27414,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "КИН 028.00.00.000 ПиРЭ (2016)",
+        "pdf_page": "31",
+        "figure": "7.15",
+        "masked_fields": true
+      }
+    },
+    {
+      "id": "b2c-ks-report-example",
+      "path": "balkom-2c/ks-2016/b2c-ks-report-example.webp",
+      "sha256": "f98adcae4eabfddec96cbcfe48ff7475ea0f6b16cf2a79be09ebb6525b9b2795",
+      "bytes": 26700,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "КИН 028.00.00.000 ПиРЭ (2016)",
+        "pdf_page": "32",
+        "figure": "7.16",
+        "masked_fields": true
+      }
+    },
+    {
+      "id": "b2c-ks-repeat-polar",
+      "path": "balkom-2c/ks-2016/b2c-ks-repeat-polar.webp",
+      "sha256": "3b73b0e7a28d0a0c29fb03fbb49afd983918cc7f363a3afbd141792a1895999f",
+      "bytes": 127878,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "КИН 028.00.00.000 ПиРЭ (2016)",
+        "pdf_page": "34 / 39",
+        "figure": "7.17 / 7.24",
+        "masked_fields": true
+      }
+    },
+    {
+      "id": "b2c-ks-mandrel-prompt",
+      "path": "balkom-2c/ks-2016/b2c-ks-mandrel-prompt.webp",
+      "sha256": "0ced1fef9c2b696ddf6b0ea8a6db89214443f5686ef49c840c6b144156cadd11",
+      "bytes": 9662,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "КИН 028.00.00.000 ПиРЭ (2016)",
+        "pdf_page": "37",
+        "figure": "7.21",
+        "masked_fields": false
+      }
+    },
+    {
+      "id": "b2c-ks-mandrel-reading",
+      "path": "balkom-2c/ks-2016/b2c-ks-mandrel-reading.webp",
+      "sha256": "47126cae1d2d89647917e63e60d949c8c72111340e199c33fd6ebf5a86357d36",
+      "bytes": 171496,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "КИН 028.00.00.000 ПиРЭ (2016)",
+        "pdf_page": "37",
+        "figure": "7.22",
+        "masked_fields": true
+      }
+    },
+    {
+      "id": "b2c-ks-mandrel-correction",
+      "path": "balkom-2c/ks-2016/b2c-ks-mandrel-correction.webp",
+      "sha256": "e4f4bc684dc99ec2eb68aa4ba96985d2f36d8a7e8e73cff539dab521a054bc62",
+      "bytes": 105414,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "КИН 028.00.00.000 ПиРЭ (2016)",
+        "pdf_page": "38",
+        "figure": "7.23",
+        "masked_fields": false
+      }
+    },
+    {
+      "id": "b2c-ks-mandrel-polar",
+      "path": "balkom-2c/ks-2016/b2c-ks-mandrel-polar.webp",
+      "sha256": "08e04318069b93297d0a37ad82e5672b28d8892625a78b7d07df689c42f221a7",
+      "bytes": 108636,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "КИН 028.00.00.000 ПиРЭ (2016)",
+        "pdf_page": "38",
+        "figure": "7.24",
+        "masked_fields": true
+      }
+    },
+    {
+      "id": "b2c-ks-angle-reference",
+      "path": "balkom-2c/ks-2016/b2c-ks-angle-reference.webp",
+      "sha256": "541cf27081ea5217cb8cc7c5bf6d581dc98f66470dbb96414e41b0de41fd69f0",
+      "bytes": 94342,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "КИН 028.00.00.000 ПиРЭ (2016)",
+        "pdf_page": "40",
+        "figure": "7.25",
+        "masked_fields": true
+      }
+    },
+    {
+      "id": "b2c-ks-angle-alignment",
+      "path": "balkom-2c/ks-2016/b2c-ks-angle-alignment.webp",
+      "sha256": "8801f6b3127246941d94444f79dbe9f2e24b5aebc4e12ed0d0186f5296a00dd5",
+      "bytes": 102928,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "КИН 028.00.00.000 ПиРЭ (2016)",
+        "pdf_page": "40",
+        "figure": "7.26",
+        "masked_fields": true
+      }
+    },
+    {
+      "id": "b2c-ks-graphs-home",
+      "path": "balkom-2c/ks-2016/b2c-ks-graphs-home.webp",
+      "sha256": "d22b758ea21998da64b9dd2d109dbd46d73aeb049b6a3527d94b3cceb5d6c69d",
+      "bytes": 33408,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "КИН 028.00.00.000 ПиРЭ (2016)",
+        "pdf_page": "42",
+        "figure": "7.27",
+        "masked_fields": false
+      }
+    },
+    {
+      "id": "b2c-ks-total-trace",
+      "path": "balkom-2c/ks-2016/b2c-ks-total-trace.webp",
+      "sha256": "d6bdd5496c1ddb1059413f2d010957dafc8a14dc1fdd81d8f7a6f62da9d8d38e",
+      "bytes": 101026,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "КИН 028.00.00.000 ПиРЭ (2016)",
+        "pdf_page": "43",
+        "figure": "7.28",
+        "masked_fields": false
+      }
+    },
+    {
+      "id": "b2c-ks-synchronous-trace",
+      "path": "balkom-2c/ks-2016/b2c-ks-synchronous-trace.webp",
+      "sha256": "42b0d2b2af3869a6f692ac5585ff2d093186654c5ed55bf21955238db15af081",
+      "bytes": 90752,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "КИН 028.00.00.000 ПиРЭ (2016)",
+        "pdf_page": "44",
+        "figure": "7.29",
+        "masked_fields": false
+      }
+    },
+    {
+      "id": "b2c-ks-harmonics",
+      "path": "balkom-2c/ks-2016/b2c-ks-harmonics.webp",
+      "sha256": "59a65c58cb0e3dcbfe56958c4cc38c79930095610e2cd70a8460b9dcd15f104d",
+      "bytes": 114572,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "КИН 028.00.00.000 ПиРЭ (2016)",
+        "pdf_page": "45",
+        "figure": "7.30",
+        "masked_fields": false
+      }
+    },
+    {
+      "id": "b2c-ks-spectrum",
+      "path": "balkom-2c/ks-2016/b2c-ks-spectrum.webp",
+      "sha256": "001b4c1acadc4f33941c9647670219eca661cd0c59bf1e13c73896edab28eeab",
+      "bytes": 129678,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "КИН 028.00.00.000 ПиРЭ (2016)",
+        "pdf_page": "46",
+        "figure": "7.31",
+        "masked_fields": false
+      }
     }
   ]
 }
