@@ -584,6 +584,771 @@
         "type": "operator_desktop_capture",
         "archive_identifier_redacted": true
       }
+    },
+    {
+      "id": "b1a-2026-p09-installer-welcome",
+      "path": "balkom-1a/manual-2026/reference-ui/b1a-2026-p09-installer-welcome.webp",
+      "sha256": "42d01d06821380f5ea5115794e75f9ab4c7f1d1332e48bc9600a6efe3f557e74",
+      "bytes": 93038,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "1.90 (2026)",
+        "pdf_page": 9,
+        "figure": "—",
+        "embedded_xref": 31,
+        "applicability": "manual_example_current_build_not_verified",
+        "masked_fields": false
+      }
+    },
+    {
+      "id": "b1a-2026-p09-installer-destination",
+      "path": "balkom-1a/manual-2026/reference-ui/b1a-2026-p09-installer-destination.webp",
+      "sha256": "1a257474b060455faa12cfb9f0b666c22d0780b23f0b6c68611146113d509a70",
+      "bytes": 9826,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "1.90 (2026)",
+        "pdf_page": 9,
+        "figure": "—",
+        "embedded_xref": 32,
+        "applicability": "manual_example_current_build_not_verified",
+        "masked_fields": true
+      }
+    },
+    {
+      "id": "b1a-2026-p10-installer-start-menu",
+      "path": "balkom-1a/manual-2026/reference-ui/b1a-2026-p10-installer-start-menu.webp",
+      "sha256": "63f281115ab187e2d429f1d6021b81b5a3dc630af33445c2e7e8d605b66993f4",
+      "bytes": 9596,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "1.90 (2026)",
+        "pdf_page": 10,
+        "figure": "—",
+        "embedded_xref": 37,
+        "applicability": "manual_example_current_build_not_verified",
+        "masked_fields": false
+      }
+    },
+    {
+      "id": "b1a-2026-p10-installer-confirm",
+      "path": "balkom-1a/manual-2026/reference-ui/b1a-2026-p10-installer-confirm.webp",
+      "sha256": "9394622c21ace94b1660fe431ba991af96eab159238c9c82ea7aadd3962c960a",
+      "bytes": 8098,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "1.90 (2026)",
+        "pdf_page": 10,
+        "figure": "—",
+        "embedded_xref": 38,
+        "applicability": "manual_example_current_build_not_verified",
+        "masked_fields": true
+      }
+    },
+    {
+      "id": "b1a-2026-p11-installer-progress",
+      "path": "balkom-1a/manual-2026/reference-ui/b1a-2026-p11-installer-progress.webp",
+      "sha256": "79c0d32114492ed696af6c5c3cf8253d364bdf9739974b2e72d720ca2774d83e",
+      "bytes": 5558,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "1.90 (2026)",
+        "pdf_page": 11,
+        "figure": "—",
+        "embedded_xref": 44,
+        "applicability": "manual_example_current_build_not_verified",
+        "masked_fields": true
+      }
+    },
+    {
+      "id": "b1a-2026-p11-driver-welcome",
+      "path": "balkom-1a/manual-2026/reference-ui/b1a-2026-p11-driver-welcome.webp",
+      "sha256": "d5c14848c528c45772cac19b7aabd976dd54b55904ead2f606ad45304a41221e",
+      "bytes": 18212,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "1.90 (2026)",
+        "pdf_page": 11,
+        "figure": "—",
+        "embedded_xref": 45,
+        "applicability": "manual_example_current_build_not_verified",
+        "masked_fields": false
+      }
+    },
+    {
+      "id": "b1a-2026-p12-driver-finish",
+      "path": "balkom-1a/manual-2026/reference-ui/b1a-2026-p12-driver-finish.webp",
+      "sha256": "ed8b5b6ce6ce77f3c487301a889e17453daffa503c9da2959db37de95ac37643",
+      "bytes": 22840,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "1.90 (2026)",
+        "pdf_page": 12,
+        "figure": "—",
+        "embedded_xref": 51,
+        "applicability": "manual_example_current_build_not_verified",
+        "masked_fields": false
+      }
+    },
+    {
+      "id": "b1a-2026-p13-installer-finish",
+      "path": "balkom-1a/manual-2026/reference-ui/b1a-2026-p13-installer-finish.webp",
+      "sha256": "277a379658979156ea4c2c516aeb5c02b105c14c524c6d79c144cc5f3f58d77c",
+      "bytes": 87140,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "1.90 (2026)",
+        "pdf_page": 13,
+        "figure": "—",
+        "embedded_xref": 56,
+        "applicability": "manual_example_current_build_not_verified",
+        "masked_fields": false
+      }
+    },
+    {
+      "id": "b1a-2026-p14-device-manager-com",
+      "path": "balkom-1a/manual-2026/reference-ui/b1a-2026-p14-device-manager-com.webp",
+      "sha256": "2c53f01286fbf894b0bcce74bbe16c6948fa18aceb8159f0034b23dca59bb15e",
+      "bytes": 9982,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "1.90 (2026)",
+        "pdf_page": 14,
+        "figure": "—",
+        "embedded_xref": 60,
+        "applicability": "manual_example_current_build_not_verified",
+        "masked_fields": false
+      }
+    },
+    {
+      "id": "b1a-2026-p14-desktop-shortcut",
+      "path": "balkom-1a/manual-2026/reference-ui/b1a-2026-p14-desktop-shortcut.webp",
+      "sha256": "7476325c80761ffb4e4e0aa415b06a82eecb085ce39e9a43c9c0956f1d6b7368",
+      "bytes": 5392,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "1.90 (2026)",
+        "pdf_page": 14,
+        "figure": "—",
+        "embedded_xref": 61,
+        "applicability": "manual_example_current_build_not_verified",
+        "masked_fields": false
+      }
+    },
+    {
+      "id": "b1a-2026-p18-instrument-settings",
+      "path": "balkom-1a/manual-2026/reference-ui/b1a-2026-p18-instrument-settings.webp",
+      "sha256": "6185b228c3b3e7fb7da598941642db2b1c9ef7832a3a1cbc6deed14b589e4543",
+      "bytes": 11854,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "1.90 (2026)",
+        "pdf_page": 18,
+        "figure": "7.3",
+        "embedded_xref": 78,
+        "applicability": "manual_example_current_build_not_verified",
+        "masked_fields": false
+      }
+    },
+    {
+      "id": "b1a-2026-p20-vibrometer-readings",
+      "path": "balkom-1a/manual-2026/reference-ui/b1a-2026-p20-vibrometer-readings.webp",
+      "sha256": "f591e39d7bc5decbc5d6f0641a4519b57ef6b4c490c8152b45f8a4e766c326cd",
+      "bytes": 403074,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "1.90 (2026)",
+        "pdf_page": 20,
+        "figure": "7.4",
+        "embedded_xref": 86,
+        "applicability": "manual_example_current_build_not_verified",
+        "masked_fields": true
+      }
+    },
+    {
+      "id": "b1a-2026-p21-one-plane-archive",
+      "path": "balkom-1a/manual-2026/reference-ui/b1a-2026-p21-one-plane-archive.webp",
+      "sha256": "d1cc052a6662a42a4eec4ecdf84e6fa12f6e15053885c96e4d41c417715887c5",
+      "bytes": 33628,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "1.90 (2026)",
+        "pdf_page": 21,
+        "figure": "7.5",
+        "embedded_xref": 90,
+        "applicability": "manual_example_current_build_not_verified",
+        "masked_fields": true
+      }
+    },
+    {
+      "id": "b1a-2026-p24-legacy-tolerance-panel",
+      "path": "balkom-1a/manual-2026/reference-ui/b1a-2026-p24-legacy-tolerance-panel.webp",
+      "sha256": "14cd020f62c8d62367baa6c5e43ed5788d2c8714a6a461ed8b375d4f9266e8be",
+      "bytes": 2502,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "1.90 (2026)",
+        "pdf_page": 24,
+        "figure": "7.7 / 7.25",
+        "embedded_xref": 103,
+        "applicability": "manual_example_current_build_not_verified",
+        "masked_fields": false
+      }
+    },
+    {
+      "id": "b1a-2026-p24-legacy-grade-selector",
+      "path": "balkom-1a/manual-2026/reference-ui/b1a-2026-p24-legacy-grade-selector.webp",
+      "sha256": "540b79ed54032c27fa5a4467856f864aed22de426f5364e55cb2637805bd25dc",
+      "bytes": 37768,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "1.90 (2026)",
+        "pdf_page": 24,
+        "figure": "7.8 / 7.26",
+        "embedded_xref": 102,
+        "applicability": "manual_example_current_build_not_verified",
+        "masked_fields": false
+      }
+    },
+    {
+      "id": "b1a-2026-p25-one-plane-baseline-graphs",
+      "path": "balkom-1a/manual-2026/reference-ui/b1a-2026-p25-one-plane-baseline-graphs.webp",
+      "sha256": "bc9bf9e1d51bb2e28ed073e62d8e599a69d53a750fa25007b1e88a2d8f7a0665",
+      "bytes": 34846,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "1.90 (2026)",
+        "pdf_page": 25,
+        "figure": "7.9",
+        "embedded_xref": 109,
+        "applicability": "manual_example_current_build_not_verified",
+        "masked_fields": true
+      }
+    },
+    {
+      "id": "b1a-2026-p26-one-plane-trial-result",
+      "path": "balkom-1a/manual-2026/reference-ui/b1a-2026-p26-one-plane-trial-result.webp",
+      "sha256": "41be464415a694be652e064e53b866e8007dff2212b2987c2d48ccc67881d6e2",
+      "bytes": 50582,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "1.90 (2026)",
+        "pdf_page": 26,
+        "figure": "7.10",
+        "embedded_xref": 114,
+        "applicability": "manual_example_current_build_not_verified",
+        "masked_fields": true
+      }
+    },
+    {
+      "id": "b1a-2026-p27-one-plane-polar",
+      "path": "balkom-1a/manual-2026/reference-ui/b1a-2026-p27-one-plane-polar.webp",
+      "sha256": "8e5d9b9f64d0f18e37943c24323976a3c7a8e287d775b5983b418d5e7d4dff08",
+      "bytes": 13174,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "1.90 (2026)",
+        "pdf_page": 27,
+        "figure": "7.11",
+        "embedded_xref": 119,
+        "applicability": "manual_example_current_build_not_verified",
+        "masked_fields": false
+      }
+    },
+    {
+      "id": "b1a-2026-p28-one-plane-blade-result",
+      "path": "balkom-1a/manual-2026/reference-ui/b1a-2026-p28-one-plane-blade-result.webp",
+      "sha256": "0f3b1386811b5d28f518fae2e18207cf66c3674a58b0b80dc5e898ee3a76fe59",
+      "bytes": 28942,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "1.90 (2026)",
+        "pdf_page": 28,
+        "figure": "7.12",
+        "embedded_xref": 125,
+        "applicability": "manual_example_current_build_not_verified",
+        "masked_fields": true
+      }
+    },
+    {
+      "id": "b1a-2026-p28-one-plane-blade-polar",
+      "path": "balkom-1a/manual-2026/reference-ui/b1a-2026-p28-one-plane-blade-polar.webp",
+      "sha256": "4eaa8714937400ec625d93e263176d0eca546b7cb5eb3ca522d2653fb9493464",
+      "bytes": 12074,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "1.90 (2026)",
+        "pdf_page": 28,
+        "figure": "7.13",
+        "embedded_xref": 124,
+        "applicability": "manual_example_current_build_not_verified",
+        "masked_fields": false
+      }
+    },
+    {
+      "id": "b1a-2026-p29-one-plane-remove-mass",
+      "path": "balkom-1a/manual-2026/reference-ui/b1a-2026-p29-one-plane-remove-mass.webp",
+      "sha256": "87088d2188027c12f06e2830799f38cd49321390d76c728bbfb009cac1c8734e",
+      "bytes": 19648,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "1.90 (2026)",
+        "pdf_page": 29,
+        "figure": "7.14",
+        "embedded_xref": 131,
+        "applicability": "manual_example_current_build_not_verified",
+        "masked_fields": false
+      }
+    },
+    {
+      "id": "b1a-2026-p30-one-plane-verification",
+      "path": "balkom-1a/manual-2026/reference-ui/b1a-2026-p30-one-plane-verification.webp",
+      "sha256": "cdf942514f5e887d5f5320f8c606dcb29451ae43bc6de7fb51c1ff1a406f64ab",
+      "bytes": 29302,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "1.90 (2026)",
+        "pdf_page": 30,
+        "figure": "7.15",
+        "embedded_xref": 136,
+        "applicability": "manual_example_current_build_not_verified",
+        "masked_fields": true
+      }
+    },
+    {
+      "id": "b1a-2026-p31-one-plane-coefficients",
+      "path": "balkom-1a/manual-2026/reference-ui/b1a-2026-p31-one-plane-coefficients.webp",
+      "sha256": "755e1e443517a156fd7c46590223924b8e745256763677297e3139b3291424c2",
+      "bytes": 14010,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "1.90 (2026)",
+        "pdf_page": 31,
+        "figure": "7.16",
+        "embedded_xref": 141,
+        "applicability": "manual_example_current_build_not_verified",
+        "masked_fields": false
+      }
+    },
+    {
+      "id": "b1a-2026-p31-one-plane-coefficient-archive",
+      "path": "balkom-1a/manual-2026/reference-ui/b1a-2026-p31-one-plane-coefficient-archive.webp",
+      "sha256": "4a2f98f581a0b2d6f86449d0803955bc4e7a7204bba7c39224c5b402fcd80edf",
+      "bytes": 16304,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "1.90 (2026)",
+        "pdf_page": 31,
+        "figure": "7.17",
+        "embedded_xref": 142,
+        "applicability": "manual_example_current_build_not_verified",
+        "masked_fields": true
+      }
+    },
+    {
+      "id": "b1a-2026-p33-report-summary",
+      "path": "balkom-1a/manual-2026/reference-ui/b1a-2026-p33-report-summary.webp",
+      "sha256": "e54830b3dfff78bb967f4228f9f86d5138cbe898424f03583ccb958ba338de32",
+      "bytes": 13960,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "1.90 (2026)",
+        "pdf_page": 33,
+        "figure": "7.18",
+        "embedded_xref": 151,
+        "applicability": "manual_example_current_build_not_verified",
+        "masked_fields": true
+      }
+    },
+    {
+      "id": "b1a-2026-p34-report-readings",
+      "path": "balkom-1a/manual-2026/reference-ui/b1a-2026-p34-report-readings.webp",
+      "sha256": "12c89a21dfeba8038b8b028b01e4cfd1b24656d85fb442963c3b759452458237",
+      "bytes": 17764,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "1.90 (2026)",
+        "pdf_page": 34,
+        "figure": "7.19",
+        "embedded_xref": 156,
+        "applicability": "manual_example_current_build_not_verified",
+        "masked_fields": false
+      }
+    },
+    {
+      "id": "b1a-2026-p36-one-plane-repeat-result",
+      "path": "balkom-1a/manual-2026/reference-ui/b1a-2026-p36-one-plane-repeat-result.webp",
+      "sha256": "6b9c33a2b24b46a1fbc43f7d16f6c444c30f73a855126b30db9994bf59d71f57",
+      "bytes": 13554,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "1.90 (2026)",
+        "pdf_page": 36,
+        "figure": "7.21",
+        "embedded_xref": 166,
+        "applicability": "manual_example_current_build_not_verified",
+        "masked_fields": true
+      }
+    },
+    {
+      "id": "b1a-2026-p38-two-plane-archive",
+      "path": "balkom-1a/manual-2026/reference-ui/b1a-2026-p38-two-plane-archive.webp",
+      "sha256": "5b08384dcf59a7c1c3647b634a94164c79aad4b204055659f11f7ef50ec4d56b",
+      "bytes": 34702,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "1.90 (2026)",
+        "pdf_page": 38,
+        "figure": "7.23",
+        "embedded_xref": 176,
+        "applicability": "manual_example_current_build_not_verified",
+        "masked_fields": true
+      }
+    },
+    {
+      "id": "b1a-2026-p42-two-plane-baseline-graphs",
+      "path": "balkom-1a/manual-2026/reference-ui/b1a-2026-p42-two-plane-baseline-graphs.webp",
+      "sha256": "e9ff68fc5bf787ee4d010176b5871d8df18c4eae7ea70d48a8564c642b3d7f0e",
+      "bytes": 35956,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "1.90 (2026)",
+        "pdf_page": 42,
+        "figure": "7.27",
+        "embedded_xref": 191,
+        "applicability": "manual_example_current_build_not_verified",
+        "masked_fields": true
+      }
+    },
+    {
+      "id": "b1a-2026-p44-two-plane-polar",
+      "path": "balkom-1a/manual-2026/reference-ui/b1a-2026-p44-two-plane-polar.webp",
+      "sha256": "de61dbe687cf9f8b525908547526f446bb3aee79ebee426eb32636b32266ab9e",
+      "bytes": 27520,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "1.90 (2026)",
+        "pdf_page": 44,
+        "figure": "7.28",
+        "embedded_xref": 199,
+        "applicability": "manual_example_current_build_not_verified",
+        "masked_fields": false
+      }
+    },
+    {
+      "id": "b1a-2026-p44-two-plane-blade-result",
+      "path": "balkom-1a/manual-2026/reference-ui/b1a-2026-p44-two-plane-blade-result.webp",
+      "sha256": "b11965064e470c4638a954d2603e68a7f80dffad1a4c7d4dd7adc29691a3ebc4",
+      "bytes": 32688,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "1.90 (2026)",
+        "pdf_page": 44,
+        "figure": "7.29",
+        "embedded_xref": 200,
+        "applicability": "manual_example_current_build_not_verified",
+        "masked_fields": true
+      }
+    },
+    {
+      "id": "b1a-2026-p45-two-plane-blade-polar",
+      "path": "balkom-1a/manual-2026/reference-ui/b1a-2026-p45-two-plane-blade-polar.webp",
+      "sha256": "735ca92543857327d990e4a795824a51eed1d5aef233efa4e07e2192f1f65a41",
+      "bytes": 26488,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "1.90 (2026)",
+        "pdf_page": 45,
+        "figure": "7.30",
+        "embedded_xref": 206,
+        "applicability": "manual_example_current_build_not_verified",
+        "masked_fields": false
+      }
+    },
+    {
+      "id": "b1a-2026-p46-two-plane-verification",
+      "path": "balkom-1a/manual-2026/reference-ui/b1a-2026-p46-two-plane-verification.webp",
+      "sha256": "dbfa7cb5932a1fb05c866470ef7a4bb142959d45d9463cbd10a878d1cfeba49d",
+      "bytes": 311704,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "1.90 (2026)",
+        "pdf_page": 46,
+        "figure": "7.31",
+        "embedded_xref": 211,
+        "applicability": "manual_example_current_build_not_verified",
+        "masked_fields": true
+      }
+    },
+    {
+      "id": "b1a-2026-p47-two-plane-coefficients",
+      "path": "balkom-1a/manual-2026/reference-ui/b1a-2026-p47-two-plane-coefficients.webp",
+      "sha256": "2aa723e833547056799da1e0899068853dce73eb429890ec47615aed61d13080",
+      "bytes": 117282,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "1.90 (2026)",
+        "pdf_page": 47,
+        "figure": "7.32",
+        "embedded_xref": 215,
+        "applicability": "manual_example_current_build_not_verified",
+        "masked_fields": false
+      }
+    },
+    {
+      "id": "b1a-2026-p47-two-plane-coefficient-archive",
+      "path": "balkom-1a/manual-2026/reference-ui/b1a-2026-p47-two-plane-coefficient-archive.webp",
+      "sha256": "ea7af0c15fc3e5ce761712cdc4ec4952c980b6319de3336fd1e5d8bb856d486a",
+      "bytes": 21560,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "1.90 (2026)",
+        "pdf_page": 47,
+        "figure": "7.33",
+        "embedded_xref": 216,
+        "applicability": "manual_example_current_build_not_verified",
+        "masked_fields": true
+      }
+    },
+    {
+      "id": "b1a-2026-p48-plane-transfer-input",
+      "path": "balkom-1a/manual-2026/reference-ui/b1a-2026-p48-plane-transfer-input.webp",
+      "sha256": "0d7f347e08796404e40ad69d45f9f8fa99674cdb1e2c5b58acbd90ecc70e42b7",
+      "bytes": 25706,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "1.90 (2026)",
+        "pdf_page": 48,
+        "figure": "7.34",
+        "embedded_xref": 221,
+        "applicability": "manual_example_current_build_not_verified",
+        "masked_fields": false
+      }
+    },
+    {
+      "id": "b1a-2026-p49-plane-transfer-output",
+      "path": "balkom-1a/manual-2026/reference-ui/b1a-2026-p49-plane-transfer-output.webp",
+      "sha256": "f389d60422fc3ca48d73d9e8c4b88d13979648d654bf907a8aa5129e6d24c59a",
+      "bytes": 18118,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "1.90 (2026)",
+        "pdf_page": 49,
+        "figure": "7.35",
+        "embedded_xref": 226,
+        "applicability": "manual_example_current_build_not_verified",
+        "masked_fields": false
+      }
+    },
+    {
+      "id": "b1a-2026-p51-repeat-two-plane-result",
+      "path": "balkom-1a/manual-2026/reference-ui/b1a-2026-p51-repeat-two-plane-result.webp",
+      "sha256": "8cccbf10739033182d022e642e7a2cc212f7be443443e4788d2af74d7d3b9685",
+      "bytes": 269554,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "1.90 (2026)",
+        "pdf_page": 51,
+        "figure": "7.37",
+        "embedded_xref": 236,
+        "applicability": "manual_example_current_build_not_verified",
+        "masked_fields": true
+      }
+    },
+    {
+      "id": "b1a-2026-p52-repeat-two-plane-polar",
+      "path": "balkom-1a/manual-2026/reference-ui/b1a-2026-p52-repeat-two-plane-polar.webp",
+      "sha256": "02bd5dae6abc9ff885973609a496760113e4b69528c944a5e0c9064e867b744d",
+      "bytes": 18238,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "1.90 (2026)",
+        "pdf_page": 52,
+        "figure": "7.38",
+        "embedded_xref": 240,
+        "applicability": "manual_example_current_build_not_verified",
+        "masked_fields": false
+      }
+    },
+    {
+      "id": "b1a-2026-p53-repeat-two-plane-blade-result",
+      "path": "balkom-1a/manual-2026/reference-ui/b1a-2026-p53-repeat-two-plane-blade-result.webp",
+      "sha256": "759e2e858ee9edd94e4958c4c4d9f5e3470240c8c73c605d516edab3b0bd2de6",
+      "bytes": 272248,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "1.90 (2026)",
+        "pdf_page": 53,
+        "figure": "7.39",
+        "embedded_xref": 245,
+        "applicability": "manual_example_current_build_not_verified",
+        "masked_fields": true
+      }
+    },
+    {
+      "id": "b1a-2026-p54-repeat-two-plane-blade-polar",
+      "path": "balkom-1a/manual-2026/reference-ui/b1a-2026-p54-repeat-two-plane-blade-polar.webp",
+      "sha256": "72029dc2eab9b856d43b147baf5382e5fc06f4c04e9d03017328bc477f8cbd24",
+      "bytes": 17962,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "1.90 (2026)",
+        "pdf_page": 54,
+        "figure": "7.40",
+        "embedded_xref": 249,
+        "applicability": "manual_example_current_build_not_verified",
+        "masked_fields": false
+      }
+    },
+    {
+      "id": "b1a-2026-p56-graph-total",
+      "path": "balkom-1a/manual-2026/reference-ui/b1a-2026-p56-graph-total.webp",
+      "sha256": "2ab104976be033fe28cffc3a2fa2e565cd8a4d4b6503c97f36c02b95c9f686b5",
+      "bytes": 40944,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "1.90 (2026)",
+        "pdf_page": 56,
+        "figure": "7.42",
+        "embedded_xref": 258,
+        "applicability": "manual_example_current_build_not_verified",
+        "masked_fields": false
+      }
+    },
+    {
+      "id": "b1a-2026-p57-graph-rotational",
+      "path": "balkom-1a/manual-2026/reference-ui/b1a-2026-p57-graph-rotational.webp",
+      "sha256": "69600cb34ff0be4c85a87c6e187ef88f45ceb675351657fe296edb1f22e00d46",
+      "bytes": 48252,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "1.90 (2026)",
+        "pdf_page": 57,
+        "figure": "7.43",
+        "embedded_xref": 263,
+        "applicability": "manual_example_current_build_not_verified",
+        "masked_fields": false
+      }
+    },
+    {
+      "id": "b1a-2026-p58-graph-harmonics",
+      "path": "balkom-1a/manual-2026/reference-ui/b1a-2026-p58-graph-harmonics.webp",
+      "sha256": "f903f5cf1db3cea43bc2793438e115f9a4d24f5a3eb57e8b1198586833ab51e9",
+      "bytes": 44838,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "1.90 (2026)",
+        "pdf_page": 58,
+        "figure": "7.44",
+        "embedded_xref": 268,
+        "applicability": "manual_example_current_build_not_verified",
+        "masked_fields": false
+      }
+    },
+    {
+      "id": "b1a-2026-p59-graph-spectrum",
+      "path": "balkom-1a/manual-2026/reference-ui/b1a-2026-p59-graph-spectrum.webp",
+      "sha256": "2abd598f93294cd28f8c86be80d9ef35c816ebe171025f22b8024b3e4524f43a",
+      "bytes": 46998,
+      "mime": "image/webp",
+      "rights": "operator_supplied_and_authorized_for_public_docs",
+      "review_status": "image_publication_authorized",
+      "source": {
+        "manual_edition": "1.90 (2026)",
+        "pdf_page": 59,
+        "figure": "7.45",
+        "embedded_xref": 273,
+        "applicability": "manual_example_current_build_not_verified",
+        "masked_fields": false
+      }
     }
   ]
 }
