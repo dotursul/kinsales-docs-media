@@ -1649,8 +1649,8 @@
     {
       "id": "b2c-ks-run-history",
       "path": "balkom-2c/ks-2016/b2c-ks-run-history.webp",
-      "sha256": "da5a171d87782f159ee798cc71da496a651fd951d8edeec492dde8dcd4954c68",
-      "bytes": 1452,
+      "sha256": "b029ef9768391a7da448f0dc1c5f12e04b1bc85c6436e9c243ae291972dd233c",
+      "bytes": 1986,
       "mime": "image/webp",
       "rights": "operator_supplied_and_authorized_for_public_docs",
       "review_status": "image_publication_authorized",
@@ -1658,7 +1658,7 @@
         "manual_edition": "КИН 028.00.00.000 ПиРЭ (2016)",
         "pdf_page": "26",
         "figure": "7.10.а",
-        "masked_fields": true
+        "masked_fields": false
       }
     },
     {
@@ -1724,8 +1724,8 @@
     {
       "id": "b2c-ks-rotor-records",
       "path": "balkom-2c/ks-2016/b2c-ks-rotor-records.webp",
-      "sha256": "e8e32c4fb64023a7e620affdf347697ba0ca7b8e0e4c649fc1f1208ba1075bee",
-      "bytes": 25286,
+      "sha256": "2e12a297cebd04f161f9b15899359d0615823fdefc3ead6df609ee099bfbe876",
+      "bytes": 36356,
       "mime": "image/webp",
       "rights": "operator_supplied_and_authorized_for_public_docs",
       "review_status": "image_publication_authorized",
@@ -1733,14 +1733,15 @@
         "manual_edition": "КИН 028.00.00.000 ПиРЭ (2016)",
         "pdf_page": "30",
         "figure": "7.14",
-        "masked_fields": true
+        "masked_fields": false,
+        "derivative": "re-typeset layout with anonymized sample data"
       }
     },
     {
       "id": "b2c-ks-report-archive",
       "path": "balkom-2c/ks-2016/b2c-ks-report-archive.webp",
-      "sha256": "0a49569e1435c0712586f1f1dffdb3da988d3393be289dd946f40357b415d954",
-      "bytes": 27414,
+      "sha256": "1c44bb91e21ce50873e9f9a79af45a64f5ebd5e457790b42165f44bf6fe87757",
+      "bytes": 27884,
       "mime": "image/webp",
       "rights": "operator_supplied_and_authorized_for_public_docs",
       "review_status": "image_publication_authorized",
@@ -1748,14 +1749,15 @@
         "manual_edition": "КИН 028.00.00.000 ПиРЭ (2016)",
         "pdf_page": "31",
         "figure": "7.15",
-        "masked_fields": true
+        "masked_fields": false,
+        "derivative": "re-typeset layout with anonymized sample data"
       }
     },
     {
       "id": "b2c-ks-report-example",
       "path": "balkom-2c/ks-2016/b2c-ks-report-example.webp",
-      "sha256": "f98adcae4eabfddec96cbcfe48ff7475ea0f6b16cf2a79be09ebb6525b9b2795",
-      "bytes": 26700,
+      "sha256": "d93d840b6a49140f1cba2e9d529cd7eb46bf7152761c7fce85e1399c7ff4de1a",
+      "bytes": 52712,
       "mime": "image/webp",
       "rights": "operator_supplied_and_authorized_for_public_docs",
       "review_status": "image_publication_authorized",
@@ -1763,7 +1765,8 @@
         "manual_edition": "КИН 028.00.00.000 ПиРЭ (2016)",
         "pdf_page": "32",
         "figure": "7.16",
-        "masked_fields": true
+        "masked_fields": false,
+        "derivative": "re-typeset layout with anonymized sample data"
       }
     },
     {
