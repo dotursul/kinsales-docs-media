@@ -792,8 +792,8 @@
     {
       "id": "b1a-2026-p21-one-plane-archive",
       "path": "balkom-1a/manual-2026/reference-ui/b1a-2026-p21-one-plane-archive.webp",
-      "sha256": "d1cc052a6662a42a4eec4ecdf84e6fa12f6e15053885c96e4d41c417715887c5",
-      "bytes": 33628,
+      "sha256": "7376876e354549b60a3cfa40f5f5993de349b256a7a2617e83b3d634c2bf5ca4",
+      "bytes": 23668,
       "mime": "image/webp",
       "rights": "operator_supplied_and_authorized_for_public_docs",
       "review_status": "image_publication_authorized",
@@ -803,7 +803,8 @@
         "figure": "7.5",
         "embedded_xref": 90,
         "applicability": "manual_example_current_build_not_verified",
-        "masked_fields": true
+        "masked_fields": false,
+        "derivative": "re-typeset layout with anonymized sample data"
       }
     },
     {
@@ -979,8 +980,8 @@
     {
       "id": "b1a-2026-p31-one-plane-coefficient-archive",
       "path": "balkom-1a/manual-2026/reference-ui/b1a-2026-p31-one-plane-coefficient-archive.webp",
-      "sha256": "4a2f98f581a0b2d6f86449d0803955bc4e7a7204bba7c39224c5b402fcd80edf",
-      "bytes": 16304,
+      "sha256": "ef44a23910825da676810e4022f8c736930855719dbfb6978dcd8e6333a48c71",
+      "bytes": 23452,
       "mime": "image/webp",
       "rights": "operator_supplied_and_authorized_for_public_docs",
       "review_status": "image_publication_authorized",
@@ -990,14 +991,15 @@
         "figure": "7.17",
         "embedded_xref": 142,
         "applicability": "manual_example_current_build_not_verified",
-        "masked_fields": true
+        "masked_fields": false,
+        "derivative": "re-typeset layout with anonymized sample data"
       }
     },
     {
       "id": "b1a-2026-p33-report-summary",
       "path": "balkom-1a/manual-2026/reference-ui/b1a-2026-p33-report-summary.webp",
-      "sha256": "e54830b3dfff78bb967f4228f9f86d5138cbe898424f03583ccb958ba338de32",
-      "bytes": 13960,
+      "sha256": "9959be0604963268d947e0a1e9ed353780b67bddd50a224f1cd7d792716b0a46",
+      "bytes": 40122,
       "mime": "image/webp",
       "rights": "operator_supplied_and_authorized_for_public_docs",
       "review_status": "image_publication_authorized",
@@ -1007,7 +1009,8 @@
         "figure": "7.18",
         "embedded_xref": 151,
         "applicability": "manual_example_current_build_not_verified",
-        "masked_fields": true
+        "masked_fields": false,
+        "derivative": "re-typeset layout with anonymized sample data"
       }
     },
     {
@@ -1047,8 +1050,8 @@
     {
       "id": "b1a-2026-p38-two-plane-archive",
       "path": "balkom-1a/manual-2026/reference-ui/b1a-2026-p38-two-plane-archive.webp",
-      "sha256": "5b08384dcf59a7c1c3647b634a94164c79aad4b204055659f11f7ef50ec4d56b",
-      "bytes": 34702,
+      "sha256": "0bb038e537e9f4c4fd5a0ceea627364629d72ff2583bbc9fffb523d921c2f1f3",
+      "bytes": 24280,
       "mime": "image/webp",
       "rights": "operator_supplied_and_authorized_for_public_docs",
       "review_status": "image_publication_authorized",
@@ -1058,7 +1061,8 @@
         "figure": "7.23",
         "embedded_xref": 176,
         "applicability": "manual_example_current_build_not_verified",
-        "masked_fields": true
+        "masked_fields": false,
+        "derivative": "re-typeset layout with anonymized sample data"
       }
     },
     {
@@ -1166,8 +1170,8 @@
     {
       "id": "b1a-2026-p47-two-plane-coefficient-archive",
       "path": "balkom-1a/manual-2026/reference-ui/b1a-2026-p47-two-plane-coefficient-archive.webp",
-      "sha256": "ea7af0c15fc3e5ce761712cdc4ec4952c980b6319de3336fd1e5d8bb856d486a",
-      "bytes": 21560,
+      "sha256": "e7ee7657201f022118e354cdfe9b7c6fc30a0c49a34c0b5d7080ff893c9dd688",
+      "bytes": 24052,
       "mime": "image/webp",
       "rights": "operator_supplied_and_authorized_for_public_docs",
       "review_status": "image_publication_authorized",
@@ -1177,7 +1181,8 @@
         "figure": "7.33",
         "embedded_xref": 216,
         "applicability": "manual_example_current_build_not_verified",
-        "masked_fields": true
+        "masked_fields": false,
+        "derivative": "re-typeset layout with anonymized sample data"
       }
     },
     {
